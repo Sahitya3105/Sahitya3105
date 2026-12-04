@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="Sahitya Chaddha: ML, NLP and Document AI">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04110d"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+  <linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#00ff9c"/><stop offset="1" stop-color="#4fc3f7"/></linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00ff9c" stop-opacity="0"/><stop offset="1" stop-color="#00ff9c" stop-opacity="0.5"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#00ff9c" stroke-opacity="0.07"/></pattern>
+  <filter id="glow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="docclip"><rect width="250" height="250" rx="10"/></clipPath>
+</defs>
+<rect width="1000" height="320" rx="14" fill="url(#bg)"/>
+<rect width="1000" height="320" rx="14" fill="url(#grid)"/>
+<rect x="1" y="1" width="998" height="318" rx="14" fill="none" stroke="#00ff9c" stroke-opacity="0.35"/>
+<g fill="none" stroke="#00ff9c" stroke-width="2" stroke-linecap="round" opacity="0.8">
+  <path d="M18 44V18H44"/><path d="M956 18H982V44"/><path d="M18 276V302H44"/><path d="M982 276V302H956"/>
+</g>
+
+<!-- left: identity -->
+<text x="50" y="78" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="15" fill="#00ff9c" fill-opacity="0.85">$ whoami</text>
+<rect x="126" y="65" width="9" height="16" fill="#00ff9c"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="50" y="135" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="50" font-weight="700" letter-spacing="3" fill="url(#name)" filter="url(#glow)">SAHITYA CHADDHA</text>
+<rect x="50" y="152" height="2" fill="#00ff9c" width="0">
+  <animate attributeName="width" values="0;440;440;0" keyTimes="0;0.15;0.9;1" dur="8s" repeatCount="indefinite"/>
+</rect>
+<text x="50" y="192" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="19" fill="#e6edf3">
+      Research Intern · Samsung R&amp;D (PRISM)
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.00;0.04;0.21;0.25;1" dur="12s" repeatCount="indefinite"/>
+    </text><text x="50" y="192" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="19" fill="#e6edf3">
+      OCR · Key Information Extraction · NLP
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.29;0.46;0.50;1" dur="12s" repeatCount="indefinite"/>
+    </text><text x="50" y="192" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="19" fill="#e6edf3">
+      Published @ ICON 2026
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.54;0.71;0.75;1" dur="12s" repeatCount="indefinite"/>
+    </text><text x="50" y="192" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="19" fill="#e6edf3">
+      CSE @ Ramaiah Institute of Technology
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.75;0.79;0.96;1.00;1" dur="12s" repeatCount="indefinite"/>
+    </text>
+<rect x="50" y="232" width="78" height="26" rx="13" fill="#00ff9c" fill-opacity="0.08" stroke="#00ff9c" stroke-opacity="0.55"/><text x="89.0" y="249" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="12" fill="#00ff9c">PYTHON</text><rect x="138" y="232" width="64" height="26" rx="13" fill="#00ff9c" fill-opacity="0.08" stroke="#00ff9c" stroke-opacity="0.55"/><text x="170.0" y="249" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="12" fill="#00ff9c">ONNX</text><rect x="212" y="232" width="60" height="26" rx="13" fill="#00ff9c" fill-opacity="0.08" stroke="#00ff9c" stroke-opacity="0.55"/><text x="242.0" y="249" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="12" fill="#00ff9c">LiLT</text><rect x="282" y="232" width="98" height="26" rx="13" fill="#00ff9c" fill-opacity="0.08" stroke="#00ff9c" stroke-opacity="0.55"/><text x="331.0" y="249" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="12" fill="#00ff9c">RapidOCR</text><rect x="390" y="232" width="84" height="26" rx="13" fill="#00ff9c" fill-opacity="0.08" stroke="#00ff9c" stroke-opacity="0.55"/><text x="432.0" y="249" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="12" fill="#00ff9c">FastAPI</text>
+<text x="50" y="292" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="11" fill="#6e7681">// bengaluru, india · open to research, internships &amp; collabs</text>
+
+<!-- right: OCR scan -->
+<g transform="translate(690,35)">
+  <rect width="250" height="250" rx="10" fill="#0f1623" stroke="#00ff9c" stroke-opacity="0.5"/>
+  <g clip-path="url(#docclip)">
+    <rect x="16" y="18" width="110" height="16" rx="2" fill="#1c2840"/><rect x="150" y="18" width="84" height="16" rx="2" fill="#1c2840"/><rect x="16" y="52" width="90" height="12" rx="2" fill="#1c2840"/><rect x="16" y="88" width="140" height="8" rx="2" fill="#1c2840"/><rect x="180" y="88" width="54" height="8" rx="2" fill="#1c2840"/><rect x="16" y="108" width="120" height="8" rx="2" fill="#1c2840"/><rect x="180" y="108" width="54" height="8" rx="2" fill="#1c2840"/><rect x="16" y="128" width="150" height="8" rx="2" fill="#1c2840"/><rect x="180" y="128" width="54" height="8" rx="2" fill="#1c2840"/><rect x="16" y="148" width="100" height="8" rx="2" fill="#1c2840"/><rect x="180" y="148" width="54" height="8" rx="2" fill="#1c2840"/><rect x="16" y="208" width="60" height="8" rx="2" fill="#1c2840"/><rect x="150" y="205" width="84" height="18" rx="2" fill="#1c2840"/>
+    <rect x="16" y="190" width="218" height="1" fill="#2a3a58"/>
+    
+  <g>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.058;0.088;0.95;1" dur="6.0s" repeatCount="indefinite"/>
+    <rect x="16" y="18" width="110" height="16" rx="2" fill="#00ff9c" fill-opacity="0.14" stroke="#00ff9c" stroke-width="1.2"/>
+    <text x="16" y="15" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="7.5" fill="#00ff9c">B-VENDOR</text>
+  </g>
+    
+  <g>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.058;0.088;0.95;1" dur="6.0s" repeatCount="indefinite"/>
+    <rect x="150" y="18" width="84" height="16" rx="2" fill="#4fc3f7" fill-opacity="0.14" stroke="#4fc3f7" stroke-width="1.2"/>
+    <text x="150" y="15" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="7.5" fill="#4fc3f7">B-DATE</text>
+  </g>
+    
+  <g>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.166;0.196;0.95;1" dur="6.0s" repeatCount="indefinite"/>
+    <rect x="16" y="52" width="90" height="12" rx="2" fill="#ffd166" fill-opacity="0.14" stroke="#ffd166" stroke-width="1.2"/>
+    <text x="16" y="49" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="7.5" fill="#ffd166">B-INV_NO</text>
+  </g>
+    
+  <g>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.656;0.686;0.95;1" dur="6.0s" repeatCount="indefinite"/>
+    <rect x="150" y="205" width="84" height="18" rx="2" fill="#ff6b9d" fill-opacity="0.14" stroke="#ff6b9d" stroke-width="1.2"/>
+    <text x="150" y="202" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="7.5" fill="#ff6b9d">B-TOTAL</text>
+  </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 250;0 250" keyTimes="0;0.8;1" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.75;0.8;1" dur="6s" repeatCount="indefinite"/>
+      <rect x="0" y="-34" width="250" height="34" fill="url(#beam)"/>
+      <rect x="0" y="-1" width="250" height="2" fill="#00ff9c" filter="url(#glow)"/>
+    </g>
+  </g>
+</g>
+<text x="690" y="306" font-family="'JetBrains Mono','Fira Code','Courier New',Consolas,monospace" font-size="11" fill="#4fc3f7">RapidOCR → LiLT → JSON</text>
+</svg>
