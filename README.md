@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Sahitya Chaddha: ML, NLP and Document AI" width="100%" />
+<img src="assets/banner.svg" alt="Sahitya Chaddha: MERN stack and machine learning" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=00FF9C&background=0D111700&center=true&vCenter=true&width=720&height=36&lines=%3E+Document+AI+%7C+OCR+%7C+NLP;%3E+ONNX+Runtime+%C2%B7+CPU+inference+tuning;%3E+Published+%40+ICON+2026;%3E+Open+to+research+%26+internships" alt="typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=00FF9C&background=0D111700&center=true&vCenter=true&width=720&height=36&lines=%3E+Building+with+the+MERN+stack;%3E+Ex-Research+Intern+%40+Samsung+R%26D;%3E+Paper+accepted+%40+ICON+2026;%3E+Open+to+internships+%26+collabs" alt="typing animation" />
 
 <br/>
 
 ![STATUS](https://img.shields.io/badge/STATUS-ONLINE-00ff9c?style=flat-square&labelColor=0d1117)
 ![LOC](https://img.shields.io/badge/LOC-BENGALURU,_IN-4fc3f7?style=flat-square&labelColor=0d1117)
-![MODE](https://img.shields.io/badge/MODE-RESEARCH-00ff9c?style=flat-square&labelColor=0d1117)
+![MODE](https://img.shields.io/badge/MODE-BUILDING-00ff9c?style=flat-square&labelColor=0d1117)
 ![VIEWS](https://komarev.com/ghpvc/?username=Sahitya3105&label=VIEWS&color=4fc3f7&style=flat-square&labelColor=0d1117)
 
 <br/>
@@ -23,31 +23,35 @@
 
 </div>
 
-## ▍01 / RESEARCH
+## ▍01 / EXPERIENCE & RESEARCH
 
-> **AI-Based Automated Framework for Type-Specific OCR Extraction**
-> Co-author · accepted at **ICON 2026**, the 22nd International Conference on Natural Language Processing
-> Poster + Short Oral Presentation · *ACL Anthology publication pending*
+> **Ex-Research Intern** · Samsung R&D Institute Bengaluru (PRISM) · Oct 2025 – Mar 2026
+> **Research paper** accepted at **ICON 2026** · Poster + Short Oral Presentation · *ACL Anthology publication pending*
 
 ```yaml
-focus:
-  - document understanding (OCR + layout-aware NLP)
-  - key information extraction across 9 commercial document categories
-  - on-device inference and CPU latency optimization
-toolbox: [RapidOCR, Hybrid LiLT, BIO tagging, ONNX Runtime, FastAPI]
-lab: Samsung R&D Institute Bengaluru (PRISM), Oct 2025 – Mar 2026
+experience:
+  role: Ex-Research Intern
+  org: Samsung R&D Institute Bengaluru (PRISM)
+  duration: Oct 2025 – Mar 2026
+publication:
+  venue: ICON 2026
+  status: accepted
+  format: Poster + Short Oral Presentation
+open_source:
+  program: GSSoC 2026
+  activity: issues, features, pull requests
 ```
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
-## ▍02 / BUILD LOG
+## ▍02 / COMMIT HISTORY
 
 ```mermaid
 timeline
     title commit history
-    2024 : B.E. CSE begins at Ramaiah Institute of Technology
+    2024 : AIR 17361 in JEE Advanced : AIR 1235 in COMEDK : B.E. CSE begins at Ramaiah Institute of Technology
     2025 : Winner at IdeaRise Innovation Competition : Samsung PRISM research internship starts in October
-    2026 : Internship wraps up in March : Paper accepted at ICON 2026 : Joins GSSoC as open source contributor : Advanced Learning Algorithms in progress
+    2026 : Internship wraps up in March : Paper accepted at ICON 2026 : Joins GSSoC as open source contributor
 ```
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
@@ -56,8 +60,8 @@ timeline
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,js,nodejs,express,fastapi,mysql,mongodb&theme=dark" alt="languages and backend" /><br/>
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,html,css,tailwind,git,github,vscode&theme=dark" alt="ml, web and tools" />
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,python,java,c,js,mysql&theme=dark" alt="mern, languages and databases" /><br/>
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,fastapi,html,css,tailwind,git,github,vscode&theme=dark" alt="ml, web and tools" />
 
 </div>
 
@@ -65,12 +69,12 @@ timeline
 
 | `LAYER` | `LOADED MODULES` |
 |:--|:--|
+| **MERN stack** | MongoDB · Express.js · React · Node.js |
 | **Languages** | Python · Java · C · JavaScript |
-| **ML core** | Supervised learning · Linear & logistic regression · Gradient descent · NumPy · Pandas · scikit-learn |
-| **Document AI** | RapidOCR · LiLT · BIO tagging · ONNX Runtime |
-| **Backend** | Node.js · Express.js · FastAPI |
-| **Web** | HTML5 · CSS3 · JavaScript · EJS · Tailwind CSS |
-| **Data** | MySQL · MongoDB |
+| **Backend & APIs** | Node.js · Express.js · FastAPI |
+| **Web** | HTML5 · CSS3 · JavaScript · React · EJS · Tailwind CSS |
+| **Databases** | MongoDB · MySQL |
+| **ML core** | Supervised learning · Linear & logistic regression · Gradient descent · NumPy · Pandas · scikit-learn · ONNX Runtime |
 | **Tooling** | Git · GitHub · VS Code |
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
@@ -80,7 +84,7 @@ timeline
 | `TYPE` | `ENTRY` |
 |:--|:--|
 | 🏆 **Competition** | Winner, IdeaRise 2025 Innovation Competition |
-| 📜 **Coursera** | Supervised Machine Learning: Regression and Classification (DeepLearning.AI × Stanford) · *Advanced Learning Algorithms in progress* |
+| 📜 **Coursera** | Supervised Machine Learning: Regression and Classification (DeepLearning.AI × Stanford) |
 | 🥇 **NPTEL Elite** | Database Management Systems · Discrete Mathematical Structures · Computer Networks |
 | 🌱 **Open source** | GSSoC 2026 contributor: issues, features and pull requests |
 
@@ -90,12 +94,7 @@ timeline
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sahitya3105&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9&icon_color=4fc3f7&ring_color=00ff9c" alt="github stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahitya3105&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9" alt="top languages" />
-
 <img src="https://streak-stats.demolab.com?user=Sahitya3105&hide_border=true&background=0D1117&stroke=00FF9C&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sahitya3105&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&area_color=00ff9c&hide_border=true" width="100%" alt="activity graph" />
 
 </div>
 
