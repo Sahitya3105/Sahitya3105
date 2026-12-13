@@ -1,4 +1,4 @@
-# Hi, I'm Sahitya 👋
+Sahitya 
 
 CS undergrad at Ramaiah Institute of Technology, Bengaluru. I build full-stack apps with the MERN stack and tinker with machine learning.
 
