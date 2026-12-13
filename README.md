@@ -2,8 +2,6 @@
 
 CS undergrad at Ramaiah Institute of Technology, Bengaluru. I build full-stack apps with the MERN stack and tinker with machine learning.
 
-> Works on my machine™.
-
 -  B.E. Computer Science & Engineering, 2028 · CGPA 9.53
 -  Ex-Research Intern at Samsung R&D Institute Bengaluru (PRISM)
 -  Research paper accepted at ICON 2026
