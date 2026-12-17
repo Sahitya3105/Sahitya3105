@@ -13,11 +13,13 @@ CS undergrad at Ramaiah Institute of Technology, Bengaluru. I build full-stack a
 <img src="https://skillicons.dev/icons?i=java,python,c,js&theme=dark" alt="languages" />
 
 **Machine Learning**<br/>
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,tensorflow&theme=dark" alt="machine learning" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
 
 **Web & Backend**<br/>
 <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nodejs,express,fastapi&theme=dark" alt="web and backend" />
-<img src="https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black" alt="EJS" />
+<img src="https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black" alt="EJS" />
 
 **Databases & Tools**<br/>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode&theme=dark" alt="databases and tools" />
