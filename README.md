@@ -13,8 +13,7 @@ CS undergrad at Ramaiah Institute of Technology, Bengaluru. I build full-stack a
 <img src="https://skillicons.dev/icons?i=java,python,c,js&theme=dark" alt="languages" />
 
 **Machine Learning**<br/>
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark" alt="machine learning" />
-
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark" alt="NumPy, Pandas and Scikit-learn" />
 **Web & Backend**<br/>
 <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nodejs,express,fastapi&theme=dark" alt="web and backend" /> ![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black)
 
